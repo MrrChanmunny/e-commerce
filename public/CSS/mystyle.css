@@ -1,0 +1,28 @@
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+li a {
+    text-decoration: none;
+    color: #ffffff;
+    width: 100%;
+    background-color: orange;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 5px 0;
+    
+    display: block;
+}
+a:hover {
+    
+    color: #ffffff;  
+    background-color: rgb(4, 91, 56);
+    font-weight: bold;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
